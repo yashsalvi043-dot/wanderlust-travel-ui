@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Roam – Smart Travel Destination Guide. Find the best places to visit based on when you travel."/>
+  <meta name="keywords" content="travel, destinations, in-season, off-season, budget travel, travel planner"/>
+  <meta name="author" content="Yash Salvi"/>
+  <title>Roam — Smart Travel Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="main-nav">
+    <span class="logo" onclick="goTo('landing')">Ro<em>a</em>m</span>
+    <div class="nav-steps" id="nav-steps">
+      <div class="nav-step done" id="nstep-1"><div class="nav-step-dot"></div>Discover</div>
+      <div class="nav-step-line"></div>
+      <div class="nav-step" id="nstep-2"><div class="nav-step-dot"></div>Plan</div>
+      <div class="nav-step-line"></div>
+      <div class="nav-step" id="nstep-3"><div class="nav-step-dot"></div>Explore</div>
+    </div>
+    <div class="nav-right">
+      <a id="nav-back" onclick="navBack()" style="display:none">← Back</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       PAGE 1 — LANDING
+  ═══════════════════════════════════════ -->
+  <div class="page active" id="page-landing">
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-img"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-overlay2"></div>
+      <div class="hero-content">
+        <div class="hero-tag"><span class="hero-pulse"></span>Smart Seasonal Travel</div>
+        <h1>Go where<br/><span class="hl">the season</span><br/>calls.</h1>
+        <div class="hero-bottom">
+          <p class="hero-desc">
+            Tell us <strong>when</strong> you want to travel — we'll find exactly
+            <strong>where</strong> to go. Discover destinations at their peak, or hidden
+            gems that are perfectly off-season.
+          </p>
+          <button class="btn btn-primary" onclick="goTo('planner')">
+            Start Planning <span class="arr">→</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat"><span class="stat-n">150<em>+</em></span><span class="stat-l">Destinations</span></div>
+      <div class="stat"><span class="stat-n">12</span><span class="stat-l">Months Covered</span></div>
+      <div class="stat"><span class="stat-n">98<em>%</em></span><span class="stat-l">Accuracy Rate</span></div>
+      <div class="stat"><span class="stat-n">2<em>x</em></span><span class="stat-l">Cheaper Off-Season</span></div>
+    </div>
+
+    <!-- How It Works -->
+    <section class="how">
+      <span class="section-eyebrow">How It Works</span>
+      <h2 class="section-title">Three steps to your<br/>perfect trip.</h2>
+      <div class="how-grid">
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div><h4>Tell us when you're going</h4><p>Pick your travel month — mid-June, late December, whenever works. That's all we need to start.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div><h4>Set your preferences &amp; filters</h4><p>Beach or mountains? Solo or family? Budget of $2,000 or $10,000? We personalise everything to you.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div><h4>Get smart seasonal suggestions</h4><p>We show what's in peak season — and what's a hidden gem that's cheaper and quieter right now.</p></div>
+          </div>
+        </div>
+        <div class="how-visual">
+          <img src="https://picsum.photos/seed/howvisual/800/1000" alt="Travel planning visual"/>
+          <div class="how-visual-grad"></div>
+          <div class="how-float">
+            <span class="hf-icon">🌤</span>
+            <div><div class="hf-title">Peak Season Detected</div><div class="hf-sub">Bali — July to September</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why">
+      <span class="section-eyebrow">Why Choose Roam</span>
+      <h2 class="section-title">Not just a travel site.<br/>A smart travel partner.</h2>
+      <div class="why-grid">
+        <div class="why-card"><span class="why-icon">🎯</span><h4>Seasonal Intelligence</h4><p>Every destination has a best time to visit. We know all of them — and match them to your exact month.</p></div>
+        <div class="why-card"><span class="why-icon">💸</span><h4>Off-Season Value</h4><p>Off-season doesn't mean bad. Fewer crowds, cheaper flights, more authentic. We show you both sides.</p></div>
+        <div class="why-card"><span class="why-icon">🧭</span><h4>Personalised Filters</h4><p>Beach, desert, city, mountains — filter by place type, travel style, and budget for exactly what suits you.</p></div>
+        <div class="why-card"><span class="why-icon">📸</span><h4>Real Destination Photos</h4><p>Sliding photos of every destination so you know exactly what you're getting before you go.</p></div>
+        <div class="why-card"><span class="why-icon">🌍</span><h4>Global Coverage</h4><p>From Santorini to Patagonia to the Sahara — our database spans every corner of the world.</p></div>
+        <div class="why-card"><span class="why-icon">⚡</span><h4>Instant Results</h4><p>No sign-ups, no waiting. Enter your date, hit go, get your personalised list in seconds.</p></div>
+      </div>
+    </section>
+
+    <!-- Preview Strip -->
+    <section class="preview">
+      <div class="preview-head">
+        <div>
+          <span class="section-eyebrow">Featured Destinations</span>
+          <h2 class="section-title" style="font-size:2.4rem">A taste of what awaits.</h2>
+        </div>
+        <button class="btn btn-ghost" onclick="goTo('planner')" style="padding:.7rem 1.6rem;font-size:.82rem">See All →</button>
+      </div>
+      <div class="strip">
+        <div class="prev-card"><img src="https://picsum.photos/seed/santoriniprev/600/360" alt="Santorini"/><div class="prev-card-grad"></div><span class="prev-card-badge">🏝 Island</span><div class="prev-card-info"><h4>Santorini</h4><p>Greece</p></div></div>
+        <div class="prev-card"><img src="https://picsum.photos/seed/baliprev/600/360" alt="Bali"/><div class="prev-card-grad"></div><span class="prev-card-badge">🌴 Island</span><div class="prev-card-info"><h4>Bali</h4><p>Indonesia</p></div></div>
+        <div class="prev-card"><img src="https://picsum.photos/seed/tokyoprev/600/360" alt="Tokyo"/><div class="prev-card-grad"></div><span class="prev-card-badge">🏙 City</span><div class="prev-card-info"><h4>Tokyo</h4><p>Japan</p></div></div>
+        <div class="prev-card"><img src="https://picsum.photos/seed/dubaiprev/600/360" alt="Dubai"/><div class="prev-card-grad"></div><span class="prev-card-badge">🏙 City</span><div class="prev-card-info"><h4>Dubai</h4><p>UAE</p></div></div>
+        <div class="prev-card"><img src="https://picsum.photos/seed/maldivesprev/600/360" alt="Maldives"/><div class="prev-card-grad"></div><span class="prev-card-badge">🏖 Beach</span><div class="prev-card-info"><h4>Maldives</h4><p>Maldives</p></div></div>
+        <div class="prev-card"><img src="https://picsum.photos/seed/machuprev/600/360" alt="Machu Picchu"/><div class="prev-card-grad"></div><span class="prev-card-badge">🏔 Mountains</span><div class="prev-card-info"><h4>Machu Picchu</h4><p>Peru</p></div></div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <div class="cta-band">
+      <div>
+        <h2>Your next adventure<br/>starts with a date.</h2>
+        <p>Just tell us when you want to travel. We'll handle the rest — destinations, seasons, budget, and beyond.</p>
+      </div>
+      <button class="btn btn-white" onclick="goTo('planner')">Plan My Trip →</button>
+    </div>
+
+    <footer>
+      <span class="logo" onclick="goTo('landing')">Ro<em>a</em>m</span>
+      <p>© 2025 Roam Travel Guide &nbsp;·&nbsp; Smart Seasonal Travel Planning</p>
+    </footer>
+
+  </div><!-- end page-landing -->
+
+  <!-- ═══════════════════════════════════════
+       PAGE 2 — PLANNER
+  ═══════════════════════════════════════ -->
+  <div class="page" id="page-planner">
+    <div class="planner-page">
+      <div class="planner-head">
+        <span class="section-eyebrow">Step 2 of 3</span>
+        <h1 class="section-title">Plan your <em style="color:var(--accent)">perfect</em> trip.</h1>
+        <p>Answer a few questions and we'll find destinations that match your travel window and style.</p>
+      </div>
+
+      <!-- Q1: Destination -->
+      <div class="q-block">
+        <div class="q-label"><span class="q-num">1</span>Do you have a destination in mind? <span class="q-optional">&nbsp;optional</span></div>
+        <input class="text-inp" id="dest-inp" type="text" placeholder="e.g. Bali, Europe, anywhere tropical…"/>
+      </div>
+      <div class="q-divider"></div>
+
+      <!-- Q2: Month -->
+      <div class="q-block">
+        <div class="q-label"><span class="q-num">2</span>When are you planning to travel?</div>
+        <div class="month-grid">
+          <div class="m-btn" data-m="1"  onclick="pickMonth(this)">Jan<span class="ssn">Winter</span></div>
+          <div class="m-btn" data-m="2"  onclick="pickMonth(this)">Feb<span class="ssn">Winter</span></div>
+          <div class="m-btn" data-m="3"  onclick="pickMonth(this)">Mar<span class="ssn">Spring</span></div>
+          <div class="m-btn" data-m="4"  onclick="pickMonth(this)">Apr<span class="ssn">Spring</span></div>
+          <div class="m-btn" data-m="5"  onclick="pickMonth(this)">May<span class="ssn">Spring</span></div>
+          <div class="m-btn" data-m="6"  onclick="pickMonth(this)">Jun<span class="ssn">Summer</span></div>
+          <div class="m-btn" data-m="7"  onclick="pickMonth(this)">Jul<span class="ssn">Summer</span></div>
+          <div class="m-btn" data-m="8"  onclick="pickMonth(this)">Aug<span class="ssn">Summer</span></div>
+          <div class="m-btn" data-m="9"  onclick="pickMonth(this)">Sep<span class="ssn">Fall</span></div>
+          <div class="m-btn" data-m="10" onclick="pickMonth(this)">Oct<span class="ssn">Fall</span></div>
+          <div class="m-btn" data-m="11" onclick="pickMonth(this)">Nov<span class="ssn">Fall</span></div>
+          <div class="m-btn" data-m="12" onclick="pickMonth(this)">Dec<span class="ssn">Winter</span></div>
+        </div>
+      </div>
+      <div class="q-divider"></div>
+
+      <!-- Q3: Place Type -->
+      <div class="q-block">
+        <div class="q-label"><span class="q-num">3</span>What kind of place are you looking for?</div>
+        <div class="chips" id="type-chips">
+          <div class="chip" data-v="beach"     onclick="toggleChip(this,'type')"><span class="chip-icon">🏖</span>Beach</div>
+          <div class="chip" data-v="mountains" onclick="toggleChip(this,'type')"><span class="chip-icon">🏔</span>Mountains</div>
+          <div class="chip" data-v="desert"    onclick="toggleChip(this,'type')"><span class="chip-icon">🏜</span>Desert</div>
+          <div class="chip" data-v="forest"    onclick="toggleChip(this,'type')"><span class="chip-icon">🌿</span>Forest</div>
+          <div class="chip" data-v="city"      onclick="toggleChip(this,'type')"><span class="chip-icon">🏙</span>City</div>
+          <div class="chip" data-v="island"    onclick="toggleChip(this,'type')"><span class="chip-icon">🏝</span>Island</div>
+        </div>
+      </div>
+      <div class="q-divider"></div>
+
+      <!-- Q4: Travel Style -->
+      <div class="q-block">
+        <div class="q-label"><span class="q-num">4</span>Who are you travelling with?</div>
+        <div class="chips" id="style-chips">
+          <div class="chip" data-v="solo"    onclick="toggleChip(this,'style')"><span class="chip-icon">🧍</span>Solo</div>
+          <div class="chip" data-v="couple"  onclick="toggleChip(this,'style')"><span class="chip-icon">💑</span>Couple</div>
+          <div class="chip" data-v="family"  onclick="toggleChip(this,'style')"><span class="chip-icon">👨‍👩‍👧</span>Family</div>
+          <div class="chip" data-v="friends" onclick="toggleChip(this,'style')"><span class="chip-icon">👫</span>Friends</div>
+        </div>
+      </div>
+      <div class="q-divider"></div>
+
+      <!-- Q5: Budget -->
+      <div class="q-block">
+        <div class="q-label"><span class="q-num">5</span>What's your budget per person?</div>
+        <div class="budget-card">
+          <div class="budget-top">
+            <span class="budget-lbl">Max Budget</span>
+            <span class="budget-val"><em>$</em><span id="bval">5,000</span></span>
+          </div>
+          <input type="range" id="bslider" min="500" max="10000" step="100" value="5000" oninput="updateBudget(this.value)"/>
+          <div class="budget-mm"><span>$500</span><span>$10,000</span></div>
+        </div>
+      </div>
+      <div class="q-divider"></div>
+
+      <!-- Smart Toggle -->
+      <div class="q-block">
+        <div class="smart-block">
+          <div>
+            <h4>✦ Smart Season Suggestions</h4>
+            <p>When ON, results split into <strong>In Season</strong> (peak conditions) and <strong>Off Season</strong> (budget-friendly, fewer crowds) based on your travel month.</p>
+          </div>
+          <label class="tog">
+            <input type="checkbox" id="smart-tog" checked/>
+            <div class="tog-track"></div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Find Button -->
+      <div class="find-wrap">
+        <button class="btn-find disabled" id="find-btn" onclick="doFind()">
+          <span id="find-txt">Select a travel month to continue</span>
+        </button>
+      </div>
+    </div>
+  </div><!-- end page-planner -->
+
+  <!-- ═══════════════════════════════════════
+       PAGE 3 — RESULTS
+  ═══════════════════════════════════════ -->
+  <div class="page" id="page-results">
+    <div class="results-page" id="results-root"></div>
+  </div><!-- end page-results -->
+
+  <!-- JS Files -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
